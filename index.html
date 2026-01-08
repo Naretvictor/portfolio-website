@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vadasz's Potfolio</title>
+    <!-- this is how to connect css file to html file-->
+     <link rel="stylesheet" href="style.css">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+
+     <!--------------------this for font from sj online font family-------------->
+     <script src="https://kit.fontawesome.com/c4254e24a8.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div id="header">
+        <!-- this a container inside the header class-->
+         <!-- and inside this container we will add paddings for navgation-->
+         <div class="container">
+            <nav>
+                <img src="images/logo.png" class="logo">
+                <!-- this for adding list of menus  for navgation-->
+                <ul id="sidemenu"> <!-- the reason for adding the sidemenu id here if for small devices when called  -->
+                    <li><a href="#header">Home</a></li> <!-- the #header will link the home to the header menu-->
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Sevices</a></li>
+                    <li><a href="#potfolio">Potfolio</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                     <i class="fas fa-times" onclick="closemenu()"></i> <!--- this line is an icon for small device whch will close the dislay menu-->
+              
+                </ul>
+                     <i class="fas fa-bars" onclick="openmenu()"></i>              
+                   
+            </nav>
+            <div class="header-text">
+                <p>Website Designer</p>
+                <h1>I Am <span> Victor</span> <br> from Ghana</h1>
+            </div>
+         </div>
+    </div>
+    <!-- this for about section-->
+    <!-- this side is for creating links between the navgation tabs-->
+    <div id="about">
+        <!-- this a container which hod the about -->
+        <div class="container">
+            <!-- this for creating collumns which row and -->
+             <div class="row">
+                <!-- this for creating two columns-->
+                 <div class="about-col-1">
+                    <img src="images/user.png">
+                 </div>
+                 
+                 <div class="about-col-2">
+                     <h1 class="sub-titte">About Me</h1>
+                     <p>A website Developer, Database Administrator, Active Directory Administrator, Graphics Designer, and Back-End Developer
+                        with years of personal experiece due to lack of employement, but that thus not prevent me from creating my personal
+                        pratical hands on practice and projects.
+                        Also strong understanding of networking systems using sico packet tracer, asigning ips for computeriased devices
+                     </p>
+
+                     <div class="tab-titles">
+                        <p class="tab-links Active-link" onclick="opentab('Skills')">Skills</p>
+                        <p class="tab-links" onclick="opentab('Experiece')">Experiece</p>
+                        <p class="tab-links" onclick="opentab('Education')">Education</p>
+                        <p class="tab-links" onclick="opentab('Skills')">Skills</p>
+                     </div>
+
+                     <div class="tab-contents active-tab" id="Skills">
+                        <ul>
+                            <li><span>DATABASE</span><br>Developing Backend</br></li>
+                            <li><span>FRONT END</span><br>Website designing</br></li>
+                            <li><span>HARDWARE</span><br>Repairing of computeriased devices</br></li>
+                            <li><span>SYSTEM ADMINISTRATOR</span><br>Providing Administrative Support</br></li>
+                            <li><span>NETWORKING</span><br>Installlng and asigning IPs for systems</br></li>
+                            <li><span>BACK-OFFICE SUPPORT</span><br>Analysing Data for decession Making</br></li>
+                        </ul>
+                        
+                     </div>
+
+                     <div class="tab-contents" id="Experiece">
+                        <ul>
+                            <li><span>SYSTEM SOFTWARES</span><br>Installing of Systems softwares</br></li>
+                            <li><span>FRONT END</span><br>designing Websites Using <strong> <li>HTML</li> <li>CSS</li> <li>JavaScript</li> </strong></br></li>
+                            <li><span>HARDWARE</span><br>Repairing of computeriased devices</br></li>
+                            <li><span>SYSTEM ADMINISTRATOR</span><br>Providing Administrative Support</br></li>
+                            <li><span>NETWORKING</span><br>Installlng and asigning IPs for systems</br></li>
+                            <li><span>BACK-OFFICE SUPPORT</span><br>Analysing Data for decession Making</br></li>
+                        </ul>
+                        
+                     </div>
+
+                     <div class="tab-contents" id="Education">
+                        <ul>
+                            <li><span>2018 - 2021</span><br>BSc Information Communication and Technology</br></li>
+                            <li><span>2010 - 2013</span><br>WAECE General Art</br></li>
+                            <li><span>2008 - 2010</span><br>BECE</br></li>
+                            
+                        </ul>
+                        
+                     </div>
+                 </div>
+                
+
+             </div>
+
+        </div>
+    </div>
+         <!-------------------------------------Services Section Here------------------------------------------------>
+        <div id="services">
+            <div class="container">
+                <h1 class="sub-titte">My Services</h1>
+                <div class="sevices-list">
+                    <div>
+                        <!----this for importing icon scipt into the code to be display-->
+                        <i class="fas fa-code"></i>
+                        <!-- this icon script ends here-->
+                        <h1>Web Design /UI Design</h1>
+                        <p>very well versted in web development and also work on time </p>
+                        <a href="#">Learn more</a>
+                    </div>
+
+                    <div>
+                       <i class="fa-solid fa-screwdriver-wrench"></i>
+                        <h1>Hardware Repairs</h1>
+                        <p>Troblbeshoting of Problems and Repairing </p>
+                        <a href="#">Learn more</a>
+                    </div>
+
+                    <div>
+                       <i class="fa-solid fa-network-wired"></i>
+                        <h1>Networking Administraing</h1>
+                        <p>Network Deployment and Installing of Equipments </p>
+                        <a href="#">learn more</a>
+                    </div>
+
+                    <div>
+                        <i class="fa-solid fa-database"></i>
+                        <h1>Back Office Support</h1>
+                        <p>very well versted in web development and also work on time </p>
+                        <a href="#">Learn more</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+<!------------------------Potfolio-------------------------------------------------->
+        <div id="portfolio">
+            <div class="container">
+                <h1 class="sub-titte">My Work</h1>
+                
+                <div class="work-list">
+                    <div class="work">
+                        <img src="images/wk1.jpg" alt="">
+                        <div class="layer">
+                            <h3>Social Media</h3>
+                            <p>Develop e-commence websites for business which will attract more customers
+                                for every organization. <br>
+                                <a href="#">Mo</a>
+                            </p>
+                        </div>
+                        
+                    </div>
+
+                    <div class="work">
+                        <img src="images/wk2.jpg" alt="">
+                        <div class="layer">
+                            <h3>E-Commence Websites</h3>
+                            <p>Develop e-commence websites for business which will attract more customers
+                                for every organization. <br>
+                                <a href="#">Learn More</a>
+                            </p>
+                        </div>
+                        
+                    </div>
+                    <div class="work">
+                        <img src="images/wk3.jpg" alt="">
+                        <div class="layer">
+                            <h3>E-Commence Websites</h3>
+                            <p>Develop e-commence websites for business which will attract more customers
+                                for every organization. <br>
+                                <a href="#">Learn More</a>
+                            </p>
+                        </div>
+                        
+                    </div>
+                    <div class="work">
+                        <img src="images/wk4.jpg" alt="">
+                        <div class="layer">
+                            <h3>E-Commence Websites</h3>
+                            <p>Develop e-commence websites for business which will attract more customers
+                                for every organization. <br>
+                                <a href="#">Learn More</a>
+                            </p>
+                        </div>
+                        
+                    </div>
+                </div>
+
+                <!---- this after class work-list div then add this bottumn-->
+                <a href="#" class="btn">See more</a>
+            </div>
+        </div>
+
+        <!-------------contact section---------------->
+        <div id="contact">
+            <div class="container">
+                <div class="row">
+                    <div class="contact-left">
+                        <h1 class="sub-titte">Contact Me</h1>
+                        <p>vadaszbouy26@gmail.com</p>
+                        <p>0599174767 / 0538617977</p>
+                        <div class="social-icons">
+                            <a href="https://facebook.com"><i class="fa-brands fa-facebook"></i></a>
+                            <a href="https://0599174764"><i class="fa-brands fa-whatsapp"></i></a>
+                            <a href="https://nateyvictor261@mail.com"><i class="fa-regular fa-envelope"></i></i></a>
+                            
+                        </div>
+                        <!--- ths for file download from the site-->
+                             <a href="images/my-cv.pdf" download class="btn" class="btn2">Download CV</a>
+                        
+                    </div>
+                    
+                    <div class="contact-right">
+                        <form>
+                            <input type="text" name="name" placeholder="Enter Your Name" required>
+                            <input type="text" name="email" placeholder="Enter Your E-Mail" required>
+                            <textarea name="message" rows="6" placeholder="Write Your Message"></textarea>
+                            <button type="submit" class="btn btn2 ">submit</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>copyright @ Victor. Made by VadaszBouy IT Center For Inovations</p>
+            </div>
+        </div>
+
+
+
+        <!-- after adding the id in the tab-content such as id='Skills' and Education then add a script to it here-->
+         
+         <script>
+            //<!--the tablink is a class called from the div class hoding the tablinks -->
+            //<!--and the tab-content is also a class called from the div class-->
+            var tablinks = document.getElementsByClassName("tab-links");
+            var tabcontents = document.getElementsByClassName("tab-contents");
+
+            //<!---defind a funcion for the opentab-->
+            function opentab(tabname){
+                // this section will display the content of the about when clicked on and will hide the underline transision as well
+                for(tablink of tablinks){
+                    tablink.classList.remove("Active-link");
+                }
+                // this section will display the content of the about when clicked on and will hide the underline transision as well
+                for(tabcontent of tabcontents){
+                    tabcontent.classList.remove("active-tab");
+                }
+                // this section help display the transition line below when clicked on any of the about links content
+                event.currentTarget.classList.add("Active-link");
+                // so when you click on the tab it will send the tab name example education or skill to the tabname and activate it and add active tab
+                document.getElementById(tabname).classList.add("active-tab");
+            }
+
+         </script>
+
+         <!----- this for the calling the sidemenu id class for small screen devices -->
+         <script>
+            var  sidemenu = document.getElementById("sidemenu"); /* then pass the sidemenu id created here*/
+            /* then add the function that we have added in the icon, which is openmenu and closemens*/
+            function openmenu(){
+                sidemenu.style.right = "0"; /* this will be visible */
+            }
+
+            function closemenu(){
+                sidemenu.style.right = "-200px"; /* this will hide it */
+            }
+         </script>
+</body>
+</html>

@@ -1,0 +1,459 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', 'sans-serif';
+    box-sizing: border-box;
+}
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    background: black;
+    color: white;
+}
+
+#header{
+    width: 100%;
+    height: 100vh;
+    background-image: url(images/bk.png);
+    background-size: cover;
+    background-position: center;
+}
+    /* for this is to shift the right text menus little to the left*/
+.container{
+    padding: 10px 10%;
+}
+
+/* this will make the navlinks to be side by side */
+nav{
+    display: flex;
+    align-items: center;
+    /* the justify content will live space between them */
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+/* this for resizing the logo*/
+.logo{
+    width: 140px;
+}
+/* this for displaying the navgation links horizontally form */
+nav ul li{
+    display: inline-block;
+    list-style: none;
+    margin: 10px 20px; /* this line will give space from top which is 10px and space from right 20px*/
+
+}
+    /* this is to change the menu list color and remove the underline  */
+nav ul li a{
+        color: white;
+        text-decoration: none;
+        font-size: 18px;
+        position: relative;
+}
+    /* this is to add fler  line under the navetion text to the menu list */
+nav ul li a::after{
+    content: '';
+    width: 0; /* this line controls the decoration line below the navgation text */
+    height: 3px;
+    background: red;
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    transition: 0.5s; /* this line activate the line below the text and deactivate it */
+}
+/* this will enable the line whenever the cursor is moved to a paticular nav text*/
+nav ul li a:hover::after{
+    width: 100%;
+}
+/* this for styling the text on the website*/
+.header-text{
+    margin-top: 20%;
+    font-size: 30px;
+}
+
+/* this for styling the h1 text on the website*/
+.header-text h1{
+    font-size: 60px;
+    margin-top: 20px;
+}
+
+.header-text h1 span{
+    color: #ff004f;
+}
+    /*-------------------- ths for about section--------------- */
+
+#about{
+    padding: 80px 0;
+    color: #ababab;
+}
+.row{
+    /* this will help display the content side by side*/
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+
+}
+.about-col-1{
+    flex-basis: 35%; /* it means the width of the column will be 35%*/
+}
+.about-col-1 img{
+    width: 100%;
+    border-radius: 15px; /* this will shape the edges of the image*/
+    
+}
+
+.about-col-2{
+    flex-basis: 60%;
+}
+
+.sub-titte{
+    font-size: 60px;
+    font-weight: 600;
+    color: white;
+}
+
+.tab-titles{
+    display: flex;
+    margin: 20px 0 40px;
+}
+
+.tab-links{
+    margin-right: 50px;
+    font-size: 18px;
+    font-weight: 500;
+    cursor: pointer;
+    position: relative;
+}
+.tab-links::after{
+    content: ' ';
+    width: 0;
+    height: 3px;
+    background: #ff004f;
+    position: absolute;
+    left: 0;
+    bottom: -8px;
+    transition: 0.5s;
+
+
+}
+.tab-links.Active-link::after{
+    width: 50%;
+}
+/* this for the list section */
+.tab-contents ul li{
+    list-style: none;
+    margin: 10px 0;
+}
+
+.tab-contents ul li span{
+    color: #eb2e6a;
+    font-size: 14px;
+}
+/* this will hide all the about contents such as skills and ecperience and education*/
+.tab-contents{
+    display: none;
+}
+/* this will activate the about content back for it to be viible*/
+.tab-contents.active-tab{
+    display: block;
+}
+
+/*--------------------- My Services section-------------------*/
+#services{
+    padding: 30px 0; /* this messnis from top to bottom*/
+}
+
+.sevices-list{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    grid-gap: 30px;
+    margin-top: 50px;
+    font-size: 80%;
+}
+/* this for putting the service list div with a background boxing */
+.sevices-list div{
+    background-color: #262626;
+    padding: 40px;
+    font-size: 13px;
+    font-weight: 300;
+    border-radius: 10px;
+    transition: background 0.5s, transform 0.5s; /* this for transition effect on the dev cotainer*/
+} 
+
+.sevices-list div i{
+    font-size: 50px;
+    margin-bottom: 30px;
+}
+
+.sevices-list div h2{
+    font-size: 30px;
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+.sevices-list div a{
+    text-decoration: none;
+    color:white;
+    font-size: 16px;
+    margin-top: 20px;
+    display: inline-block;
+}
+.sevices-list div:hover{
+    background: #ed0f56;
+    transform: translateY(-10px); /* this line will move the services up alittle*/
+}
+
+/* ----------------------- this for the portfolio section -------------------------*/
+#portfolio{
+    padding: 50px 0; /* this means space 50 from the top and 0 from the down  my work text*/ 
+}
+
+.work-list{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    grid-gap: 40px;
+    margin-top: 50px;
+}
+.work{
+    border-radius: 10px;
+    position: relative;
+    overflow: hidden;
+}
+
+.work img{
+    width: 100%;
+    border-radius: 10px;
+    display: block;
+    transition: transform 0.5s; /* this for quick zoom of the image at work section*/
+}
+
+/* this layer class will display the text on the image at my work section*/
+.layer{
+    width: 100%;
+    height: 0%;
+    background: linear-gradient(rgba(0,0,0,0.2), #ff004f);
+    border-radius: 10%;
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 0 40px;
+    text-align: center;
+    font-size: 14px;
+    transition: transform 0.5s;
+}
+.layer h3{
+    font-weight: 500px;
+    margin-bottom: 20px;
+}
+
+.layer a{
+    margin-top: 20px;
+    color: #ece9e9;
+    text-decoration: none;
+    font-size: 18px;
+    line-height: 60px;
+    background: #000000;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    text-align: center;
+}
+
+/* this will add zoom effect to the image whenever the coursor is placed on the image */
+.work:hover img{
+    transform: scale(1.1);
+
+}
+/* this section will only display the hidding text which is reduced by the hight o 0 
+which will also zoom the image whenever the curser is playced on the image */
+.work:hover .layer{
+    height: 100%;
+}
+
+/* this section is for the bottun links see more */
+.btn{
+    display: block;
+    margin: 50px auto;
+    width: fit-content;
+    border: 1px solid #ff004f;
+    padding: 14px 50px;
+    border-radius: 6px;
+    text-decoration: none;
+    color: #ece9e9;
+    transition: background 0.5s;
+}
+
+.btn:hover{
+    background: #ff004f;
+
+}
+/* this section is for the contact left section which consist of name, email and message */
+.contact-left{
+    flex-basis: 30%;
+}
+
+.contact-right{
+    flex-basis: 60%;
+}
+
+.contact-left p{
+    margin-top: 30px;
+}
+/* this side is for the icons */
+.contact-left p i{
+    color: #ff004f;
+    margin-right: 15px;
+    font-size: 15px;
+}
+
+.social-icons{
+    margin-top: 30px;
+}
+
+.social-icons a{
+    text-decoration: none;
+    font-size: 20px;
+    margin-right: 15px;
+    color: #ababab;
+    display: inline-block;
+    transition: transform 0.5s;
+}
+.social-icons a:hover{
+    color: #ff004f;
+    transform: rotateY(-5px);
+}
+
+.btn.btn2{
+    display: inline-block;
+    background-color: #ff004f;
+    border-radius: 6px;
+    
+}
+/* this for the form section which consist of name, email and message */
+.contact-right form{
+    width: 100%;
+}
+form input,  form textarea{
+    width: 100%;
+    border: 0;
+    outline: none;
+    background: #363434;
+    padding: 15px;
+    margin: 15px 0;
+    color: white;
+    font-size: 18px;
+    border-radius: 6px;
+}
+
+/* this for the submiting button sextion */
+form .btn2{
+    padding: 14px 60px;
+    font-size: 18px;
+    margin-top: 20px;
+    cursor: pointer; 
+
+}
+/* this for the copyright section */
+.copyright{
+    width: 100%;
+    text-align: center;
+    padding: 25px 0;
+    background: #363434;
+    font-weight: 300;
+    margin-top: 20px;
+}
+
+    nav .fas{
+    display: none; /* this will hide the navigation icons when it on a lage device*/
+}
+
+
+/* this section is for making the site very responsive to all devices */
+@media only screen and (max-width: 600px){
+    #header{
+        background-image: url(images/phone-bg.png);
+    }
+
+    /* this for the text to fit will in the area on a small screens */
+    .header-text{
+        margin-top: 100px;
+        font-size: 15px;
+
+    }
+    .header-text h1{
+        font-size: 30px;
+    }
+        /* this for the navigation display */
+    nav .fas{
+    display: block; /* this will dispalay the  the navigation icons when it on a small device*/
+    font-size: 30px;
+    }
+
+    nav ul{
+        background: #581127;
+        position: fixed;
+        top: 0;
+        right: -200px; /* this will hide the side navigation list*/
+        width: 200px;
+        height: 100vh;
+        padding-top: 50px;
+        z-index: 2;
+        transition: right 0.5s;
+    }
+        /* this for arranging the navigationlist in vetical other */
+    nav ul li{
+        display: block; 
+        margin: 25px;
+
+    }
+
+    nav ul .fas{
+
+        position: absolute;
+        top: 25px;
+        left: 25px;
+        cursor: pointer;
+
+    }
+
+    /* this for decreasing the font size for the text when it in small device mode */
+    .sub-titte{
+        font-size: 30px;
+    }
+
+    .about-col-1, .about-col-2{
+        flex-basis: 100%;
+    }
+    .about-col-1{
+        margin-bottom: 30px; /* this for the image section on the about cpl-1 */
+    }
+
+    .about-col-2{
+        font-size: 14px;
+    }
+
+    /* this for the text section in the tab links */
+    .tab-links{     
+        font-size: 16px;
+        margin-right: 20px;
+        
+    }
+
+    /* this section is for the contact me section at the left and the messagin section at the right*/
+    .contact-left, .contact-right{
+        flex-basis: 100%;
+    }
+
+    /* this sectionis for the copyright section */
+    .copyright{
+        font-size: 14px;
+
+    }
+}
+
